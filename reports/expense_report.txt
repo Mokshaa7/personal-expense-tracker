@@ -1,0 +1,20 @@
+PERSONAL EXPENSE REPORT
+===========================
+
+Total Spending: ₹2347384
+Average Daily Spending: ₹4694.77
+Highest Spending Category: Rent
+
+Category-wise Spending:
+Category
+Bills            245962
+Education        381834
+Entertainment    130667
+Food              21143
+Groceries        117790
+Health           222795
+Rent             870629
+Shopping         254276
+Subscriptions     60466
+Travel            41822
+Name: Amount, dtype: int64

@@ -1,0 +1,501 @@
+Date,Category,Amount,Payment_Method,Description
+2025-01-01,Rent,22028,Debit Card,Hostel Fee
+2025-01-02,Subscriptions,103,Credit Card,Netflix
+2025-01-02,Shopping,1140,UPI,Electronics
+2025-01-03,Subscriptions,1208,Cash,Netflix
+2025-01-03,Health,1073,Net Banking,Doctor Visit
+2025-01-04,Food,268,Cash,Dinner
+2025-01-04,Subscriptions,477,UPI,YouTube Premium
+2025-01-06,Rent,15843,Credit Card,PG Rent
+2025-01-07,Rent,19386,Debit Card,Monthly Rent
+2025-01-07,Education,2849,Net Banking,Course Fee
+2025-01-07,Bills,4022,UPI,Internet Bill
+2025-01-07,Food,774,UPI,Snacks
+2025-01-08,Education,5056,Cash,Books
+2025-01-08,Subscriptions,614,Net Banking,YouTube Premium
+2025-01-08,Travel,832,Net Banking,Cab Fare
+2025-01-10,Bills,1473,Cash,Mobile Recharge
+2025-01-13,Bills,7632,Cash,Mobile Recharge
+2025-01-15,Bills,1880,Debit Card,Gas Bill
+2025-01-17,Health,6263,Cash,Doctor Visit
+2025-01-18,Entertainment,837,Cash,Concert
+2025-01-20,Bills,6087,Cash,Internet Bill
+2025-01-21,Groceries,3163,Credit Card,Vegetables
+2025-01-22,Shopping,7878,Cash,Shoes
+2025-01-22,Education,10109,Credit Card,Stationery
+2025-01-23,Rent,6265,Cash,PG Rent
+2025-01-24,Entertainment,3775,Debit Card,Netflix
+2025-01-26,Education,11232,Net Banking,Books
+2025-01-26,Bills,2536,Debit Card,Gas Bill
+2025-01-27,Health,506,UPI,Health Checkup
+2025-01-27,Health,6554,Credit Card,Medicines
+2025-01-27,Groceries,1715,UPI,Fruits
+2025-01-28,Entertainment,3184,Net Banking,Netflix
+2025-01-28,Shopping,4534,UPI,Accessories
+2025-01-29,Travel,2125,Net Banking,Flight
+2025-01-29,Rent,16553,Cash,PG Rent
+2025-01-29,Entertainment,4969,Cash,Netflix
+2025-01-30,Travel,1092,Net Banking,Flight
+2025-01-31,Rent,24465,Net Banking,Monthly Rent
+2025-02-01,Health,2857,Credit Card,Gym
+2025-02-02,Rent,17753,Debit Card,Hostel Fee
+2025-02-03,Health,6099,Credit Card,Doctor Visit
+2025-02-05,Entertainment,2408,Cash,Concert
+2025-02-06,Rent,10924,Debit Card,PG Rent
+2025-02-08,Rent,14561,Net Banking,Hostel Fee
+2025-02-08,Education,9560,Credit Card,Course Fee
+2025-02-08,Rent,18284,UPI,Monthly Rent
+2025-02-09,Education,14090,UPI,Course Fee
+2025-02-09,Subscriptions,926,Credit Card,Spotify
+2025-02-09,Travel,1572,Debit Card,Fuel
+2025-02-10,Rent,7016,UPI,Hostel Fee
+2025-02-11,Shopping,9978,Net Banking,Accessories
+2025-02-12,Shopping,2544,Credit Card,Electronics
+2025-02-12,Bills,3221,Credit Card,Mobile Recharge
+2025-02-12,Food,633,Debit Card,Lunch
+2025-02-13,Subscriptions,1865,Credit Card,Spotify
+2025-02-15,Health,3917,UPI,Supplements
+2025-02-17,Subscriptions,1431,Debit Card,Spotify
+2025-02-18,Health,5901,Net Banking,Health Checkup
+2025-02-19,Rent,14319,Credit Card,PG Rent
+2025-02-22,Bills,4369,Net Banking,Mobile Recharge
+2025-02-22,Rent,12954,Net Banking,Hostel Fee
+2025-02-23,Shopping,7297,Net Banking,Shoes
+2025-02-23,Bills,6975,Credit Card,Internet Bill
+2025-02-23,Bills,3780,Net Banking,Water Bill
+2025-02-24,Shopping,5406,Net Banking,Clothes
+2025-02-24,Food,858,Debit Card,Dinner
+2025-02-25,Groceries,4768,UPI,Daily Essentials
+2025-02-25,Education,14162,Net Banking,Online Course
+2025-02-25,Bills,561,Net Banking,Gas Bill
+2025-02-27,Food,206,Credit Card,Cafe
+2025-02-27,Health,4886,Credit Card,Medicines
+2025-02-28,Travel,744,UPI,Cab Fare
+2025-03-01,Food,881,Net Banking,Cafe
+2025-03-01,Rent,6044,Credit Card,Hostel Fee
+2025-03-01,Health,6775,Net Banking,Supplements
+2025-03-02,Travel,802,Cash,Flight
+2025-03-03,Health,5998,Cash,Doctor Visit
+2025-03-04,Rent,12956,UPI,Monthly Rent
+2025-03-04,Rent,14108,Credit Card,PG Rent
+2025-03-04,Subscriptions,1735,Debit Card,Cloud Storage
+2025-03-05,Rent,20482,Credit Card,PG Rent
+2025-03-05,Bills,3227,Debit Card,Gas Bill
+2025-03-06,Subscriptions,479,UPI,Spotify
+2025-03-07,Entertainment,4136,Net Banking,Gaming
+2025-03-09,Food,741,Net Banking,Lunch
+2025-03-09,Health,753,UPI,Health Checkup
+2025-03-11,Health,6636,Cash,Health Checkup
+2025-03-11,Health,5989,UPI,Supplements
+2025-03-12,Bills,5577,UPI,Water Bill
+2025-03-12,Entertainment,3697,Cash,Movie
+2025-03-12,Travel,1766,UPI,Cab Fare
+2025-03-12,Entertainment,3756,Net Banking,Netflix
+2025-03-13,Entertainment,577,Credit Card,Movie
+2025-03-14,Shopping,5886,Debit Card,Shoes
+2025-03-15,Subscriptions,314,Net Banking,Software Subscription
+2025-03-15,Travel,1126,Credit Card,Fuel
+2025-03-16,Rent,10451,UPI,PG Rent
+2025-03-16,Entertainment,438,UPI,Party
+2025-03-17,Shopping,1985,Cash,Online Shopping
+2025-03-20,Food,843,UPI,Restaurant
+2025-03-20,Shopping,2860,Debit Card,Accessories
+2025-03-21,Food,618,Cash,Lunch
+2025-03-21,Groceries,1244,Credit Card,Supermarket
+2025-03-22,Shopping,9497,Net Banking,Accessories
+2025-03-23,Food,179,Debit Card,Snacks
+2025-03-23,Groceries,2782,Cash,Supermarket
+2025-03-23,Entertainment,1450,Cash,Gaming
+2025-03-25,Shopping,6937,Debit Card,Accessories
+2025-03-26,Rent,5984,Cash,Hostel Fee
+2025-03-26,Shopping,4448,Credit Card,Shoes
+2025-03-26,Groceries,3939,Cash,Fruits
+2025-03-27,Health,265,Cash,Doctor Visit
+2025-03-28,Entertainment,504,Debit Card,Movie
+2025-03-29,Travel,1834,Net Banking,Train Ticket
+2025-03-29,Education,8540,Cash,Books
+2025-03-30,Shopping,7210,Credit Card,Online Shopping
+2025-03-30,Shopping,1989,Net Banking,Clothes
+2025-03-31,Bills,4937,UPI,Gas Bill
+2025-04-01,Subscriptions,769,Net Banking,Netflix
+2025-04-01,Rent,19170,Credit Card,Hostel Fee
+2025-04-02,Rent,21745,UPI,Monthly Rent
+2025-04-03,Rent,22613,UPI,Monthly Rent
+2025-04-03,Bills,7495,Debit Card,Internet Bill
+2025-04-03,Health,1041,UPI,Doctor Visit
+2025-04-04,Entertainment,2249,Cash,Netflix
+2025-04-04,Shopping,8673,Credit Card,Shoes
+2025-04-05,Bills,4057,UPI,Gas Bill
+2025-04-06,Subscriptions,1047,Debit Card,Cloud Storage
+2025-04-06,Health,2909,UPI,Doctor Visit
+2025-04-07,Bills,4731,UPI,Gas Bill
+2025-04-08,Food,103,UPI,Snacks
+2025-04-08,Education,11519,Debit Card,Course Fee
+2025-04-08,Shopping,4930,UPI,Accessories
+2025-04-09,Entertainment,4296,Cash,Party
+2025-04-09,Shopping,748,Net Banking,Clothes
+2025-04-12,Groceries,630,Cash,Fruits
+2025-04-13,Bills,809,UPI,Mobile Recharge
+2025-04-14,Health,1702,Credit Card,Health Checkup
+2025-04-14,Health,5487,UPI,Medicines
+2025-04-15,Bills,1113,UPI,Mobile Recharge
+2025-04-16,Bills,3758,Net Banking,Gas Bill
+2025-04-17,Bills,1361,Debit Card,Internet Bill
+2025-04-17,Subscriptions,1286,Net Banking,Netflix
+2025-04-17,Bills,1244,UPI,Internet Bill
+2025-04-17,Education,4267,Net Banking,Stationery
+2025-04-17,Rent,14554,Credit Card,Hostel Fee
+2025-04-18,Shopping,9212,UPI,Clothes
+2025-04-18,Education,7361,Net Banking,Stationery
+2025-04-19,Education,5591,UPI,Exam Fee
+2025-04-21,Subscriptions,1661,Cash,Netflix
+2025-04-22,Bills,3672,Debit Card,Electricity Bill
+2025-04-22,Subscriptions,1929,UPI,Cloud Storage
+2025-04-22,Shopping,5469,Credit Card,Shoes
+2025-04-23,Groceries,282,Credit Card,Fruits
+2025-04-23,Subscriptions,1458,Debit Card,Software Subscription
+2025-04-23,Health,496,Credit Card,Gym
+2025-04-23,Education,8896,Credit Card,Course Fee
+2025-04-25,Food,613,UPI,Dinner
+2025-04-27,Rent,20405,UPI,Monthly Rent
+2025-04-27,Health,299,Credit Card,Gym
+2025-04-28,Food,954,Credit Card,Dinner
+2025-04-28,Shopping,5046,Credit Card,Electronics
+2025-04-28,Subscriptions,1769,Cash,Netflix
+2025-04-29,Subscriptions,611,Cash,Software Subscription
+2025-05-01,Travel,532,Cash,Train Ticket
+2025-05-02,Food,146,Debit Card,Cafe
+2025-05-02,Health,4767,Cash,Supplements
+2025-05-05,Subscriptions,261,Credit Card,Software Subscription
+2025-05-05,Subscriptions,1992,Cash,Cloud Storage
+2025-05-07,Subscriptions,1517,Cash,Software Subscription
+2025-05-08,Entertainment,4569,Net Banking,Netflix
+2025-05-10,Groceries,1718,Credit Card,Fruits
+2025-05-14,Bills,5132,Net Banking,Mobile Recharge
+2025-05-15,Bills,1254,Net Banking,Internet Bill
+2025-05-18,Entertainment,643,Cash,Movie
+2025-05-19,Shopping,8124,Net Banking,Accessories
+2025-05-19,Rent,22140,Credit Card,PG Rent
+2025-05-19,Groceries,3731,Credit Card,Supermarket
+2025-05-21,Health,2359,UPI,Supplements
+2025-05-21,Groceries,4330,Net Banking,Supermarket
+2025-05-23,Food,602,UPI,Dinner
+2025-05-23,Bills,6133,Credit Card,Electricity Bill
+2025-05-24,Subscriptions,576,Credit Card,Cloud Storage
+2025-05-25,Health,2779,Credit Card,Medicines
+2025-05-25,Subscriptions,1961,Net Banking,Cloud Storage
+2025-05-26,Bills,2066,Credit Card,Gas Bill
+2025-05-26,Groceries,4875,UPI,Daily Essentials
+2025-05-27,Groceries,1070,Debit Card,Milk
+2025-05-28,Subscriptions,522,Credit Card,Spotify
+2025-05-28,Food,447,Net Banking,Dinner
+2025-05-31,Education,9780,Net Banking,Books
+2025-05-31,Entertainment,1268,UPI,Netflix
+2025-05-31,Rent,11102,Cash,Hostel Fee
+2025-06-01,Health,1458,UPI,Gym
+2025-06-02,Education,10139,Net Banking,Books
+2025-06-02,Entertainment,1782,Debit Card,Gaming
+2025-06-03,Education,10914,Net Banking,Exam Fee
+2025-06-03,Education,14239,UPI,Exam Fee
+2025-06-03,Subscriptions,330,Net Banking,YouTube Premium
+2025-06-04,Entertainment,3352,Cash,Movie
+2025-06-04,Travel,726,Credit Card,Fuel
+2025-06-05,Shopping,350,Net Banking,Accessories
+2025-06-05,Rent,10116,Cash,PG Rent
+2025-06-05,Food,665,Debit Card,Dinner
+2025-06-06,Shopping,2262,UPI,Electronics
+2025-06-07,Bills,5069,Debit Card,Internet Bill
+2025-06-07,Groceries,3792,UPI,Fruits
+2025-06-09,Health,4494,UPI,Health Checkup
+2025-06-09,Bills,4378,Credit Card,Gas Bill
+2025-06-09,Entertainment,2082,Debit Card,Concert
+2025-06-09,Entertainment,2661,Cash,Party
+2025-06-11,Rent,10356,Net Banking,Monthly Rent
+2025-06-11,Bills,4194,UPI,Mobile Recharge
+2025-06-11,Rent,9503,Debit Card,Monthly Rent
+2025-06-13,Rent,11829,Debit Card,Hostel Fee
+2025-06-13,Bills,6528,Cash,Gas Bill
+2025-06-14,Education,2434,UPI,Online Course
+2025-06-15,Education,6901,Cash,Course Fee
+2025-06-16,Rent,6463,Credit Card,Hostel Fee
+2025-06-17,Groceries,1292,Credit Card,Supermarket
+2025-06-17,Food,239,UPI,Restaurant
+2025-06-19,Subscriptions,918,UPI,Netflix
+2025-06-20,Groceries,3474,Credit Card,Daily Essentials
+2025-06-20,Rent,12030,Net Banking,Hostel Fee
+2025-06-20,Food,633,Net Banking,Snacks
+2025-06-20,Groceries,2758,Debit Card,Supermarket
+2025-06-21,Subscriptions,1292,UPI,Software Subscription
+2025-06-21,Health,3836,Net Banking,Gym
+2025-06-22,Subscriptions,1201,Net Banking,Cloud Storage
+2025-06-23,Rent,11863,Cash,Hostel Fee
+2025-06-23,Subscriptions,640,Debit Card,YouTube Premium
+2025-06-24,Entertainment,181,Cash,Gaming
+2025-06-25,Groceries,4652,Cash,Daily Essentials
+2025-06-25,Education,14204,Debit Card,Stationery
+2025-06-26,Rent,23153,Net Banking,Hostel Fee
+2025-06-26,Rent,22289,Credit Card,Hostel Fee
+2025-06-27,Shopping,1816,UPI,Online Shopping
+2025-06-29,Rent,17127,Cash,Hostel Fee
+2025-06-30,Entertainment,2989,Cash,Concert
+2025-07-01,Education,10813,Cash,Exam Fee
+2025-07-03,Education,6134,Debit Card,Stationery
+2025-07-04,Food,249,Debit Card,Restaurant
+2025-07-05,Shopping,8428,UPI,Shoes
+2025-07-05,Shopping,3849,Credit Card,Accessories
+2025-07-05,Food,217,Credit Card,Lunch
+2025-07-05,Entertainment,997,Cash,Netflix
+2025-07-06,Food,955,UPI,Lunch
+2025-07-06,Rent,12073,Net Banking,Hostel Fee
+2025-07-08,Health,5937,Net Banking,Health Checkup
+2025-07-10,Education,2554,Net Banking,Course Fee
+2025-07-11,Health,5456,Net Banking,Supplements
+2025-07-11,Travel,2354,Credit Card,Flight
+2025-07-12,Subscriptions,1047,Debit Card,Cloud Storage
+2025-07-12,Food,303,Cash,Restaurant
+2025-07-15,Education,12613,UPI,Books
+2025-07-15,Groceries,2806,Credit Card,Fruits
+2025-07-16,Health,2414,Net Banking,Medicines
+2025-07-16,Health,5701,Cash,Doctor Visit
+2025-07-17,Education,2629,UPI,Stationery
+2025-07-17,Groceries,1578,Credit Card,Vegetables
+2025-07-19,Rent,20434,Cash,Hostel Fee
+2025-07-20,Shopping,4151,Debit Card,Shoes
+2025-07-20,Subscriptions,1995,Cash,Netflix
+2025-07-23,Shopping,1252,UPI,Accessories
+2025-07-24,Rent,13662,Credit Card,Monthly Rent
+2025-07-25,Food,495,Debit Card,Lunch
+2025-07-25,Rent,7770,Credit Card,PG Rent
+2025-07-26,Entertainment,125,Net Banking,Netflix
+2025-07-26,Education,14861,Credit Card,Stationery
+2025-07-28,Travel,2263,Credit Card,Flight
+2025-07-30,Shopping,9930,Net Banking,Online Shopping
+2025-07-30,Travel,1229,Credit Card,Bus Ticket
+2025-07-31,Entertainment,4188,Credit Card,Netflix
+2025-07-31,Entertainment,2126,Credit Card,Party
+2025-07-31,Subscriptions,1375,Cash,Software Subscription
+2025-07-31,Shopping,2125,Credit Card,Online Shopping
+2025-08-01,Travel,2366,Cash,Flight
+2025-08-02,Food,504,Credit Card,Lunch
+2025-08-02,Groceries,3381,Credit Card,Supermarket
+2025-08-03,Health,6691,Net Banking,Doctor Visit
+2025-08-04,Education,11464,Debit Card,Course Fee
+2025-08-04,Bills,519,Credit Card,Mobile Recharge
+2025-08-05,Subscriptions,505,Credit Card,Netflix
+2025-08-05,Health,2061,UPI,Medicines
+2025-08-05,Subscriptions,178,Cash,Netflix
+2025-08-05,Subscriptions,1478,Credit Card,YouTube Premium
+2025-08-06,Subscriptions,171,Credit Card,Software Subscription
+2025-08-06,Entertainment,1679,Credit Card,Concert
+2025-08-06,Bills,7968,Debit Card,Gas Bill
+2025-08-07,Health,290,UPI,Gym
+2025-08-07,Shopping,1052,Net Banking,Accessories
+2025-08-08,Subscriptions,637,Net Banking,Spotify
+2025-08-09,Bills,6254,UPI,Gas Bill
+2025-08-11,Education,6718,Credit Card,Online Course
+2025-08-12,Groceries,2220,UPI,Fruits
+2025-08-13,Health,3029,Net Banking,Health Checkup
+2025-08-13,Bills,7286,Net Banking,Internet Bill
+2025-08-13,Entertainment,3028,Cash,Concert
+2025-08-14,Entertainment,1259,UPI,Movie
+2025-08-15,Health,6966,Cash,Health Checkup
+2025-08-16,Rent,10147,UPI,Hostel Fee
+2025-08-16,Rent,21062,UPI,Hostel Fee
+2025-08-17,Rent,18849,Cash,Hostel Fee
+2025-08-18,Bills,6812,UPI,Gas Bill
+2025-08-18,Subscriptions,124,Debit Card,Netflix
+2025-08-18,Subscriptions,530,Credit Card,Netflix
+2025-08-19,Food,742,UPI,Lunch
+2025-08-19,Health,4210,Cash,Supplements
+2025-08-19,Education,8942,Net Banking,Course Fee
+2025-08-19,Bills,2123,Credit Card,Mobile Recharge
+2025-08-21,Health,1802,Debit Card,Medicines
+2025-08-21,Subscriptions,1322,Debit Card,Netflix
+2025-08-21,Subscriptions,784,Credit Card,Netflix
+2025-08-22,Health,2010,UPI,Doctor Visit
+2025-08-23,Entertainment,2568,Cash,Movie
+2025-08-23,Health,2007,Debit Card,Doctor Visit
+2025-08-23,Groceries,954,Debit Card,Fruits
+2025-08-23,Subscriptions,1118,Cash,YouTube Premium
+2025-08-25,Education,5569,UPI,Online Course
+2025-08-26,Health,2350,Credit Card,Medicines
+2025-08-28,Food,312,UPI,Dinner
+2025-08-30,Entertainment,3119,Cash,Party
+2025-08-30,Groceries,3670,Debit Card,Supermarket
+2025-08-31,Rent,6732,Net Banking,Monthly Rent
+2025-09-02,Health,3670,Cash,Gym
+2025-09-02,Bills,6659,UPI,Electricity Bill
+2025-09-03,Shopping,5487,Cash,Electronics
+2025-09-04,Subscriptions,240,Cash,Cloud Storage
+2025-09-04,Bills,6820,Cash,Mobile Recharge
+2025-09-04,Entertainment,4620,Net Banking,Netflix
+2025-09-04,Food,1000,UPI,Snacks
+2025-09-05,Subscriptions,1527,Net Banking,Spotify
+2025-09-05,Groceries,2893,Debit Card,Fruits
+2025-09-06,Food,418,Cash,Snacks
+2025-09-06,Health,5647,Debit Card,Supplements
+2025-09-07,Education,12376,Debit Card,Books
+2025-09-07,Bills,4254,Debit Card,Electricity Bill
+2025-09-08,Education,1563,Credit Card,Online Course
+2025-09-08,Subscriptions,144,Debit Card,Netflix
+2025-09-09,Education,9769,UPI,Stationery
+2025-09-10,Groceries,2341,Cash,Supermarket
+2025-09-11,Travel,774,Debit Card,Flight
+2025-09-11,Shopping,4467,Credit Card,Online Shopping
+2025-09-11,Education,5043,Credit Card,Online Course
+2025-09-11,Groceries,2144,Net Banking,Supermarket
+2025-09-13,Rent,18017,UPI,Monthly Rent
+2025-09-13,Bills,968,Credit Card,Gas Bill
+2025-09-13,Food,805,Net Banking,Lunch
+2025-09-14,Bills,7148,Credit Card,Electricity Bill
+2025-09-14,Bills,3851,Debit Card,Mobile Recharge
+2025-09-15,Education,8901,UPI,Exam Fee
+2025-09-16,Subscriptions,1221,Credit Card,Spotify
+2025-09-16,Entertainment,3267,Cash,Concert
+2025-09-17,Travel,155,Debit Card,Flight
+2025-09-17,Bills,6084,UPI,Internet Bill
+2025-09-18,Food,136,UPI,Restaurant
+2025-09-18,Travel,1428,Cash,Cab Fare
+2025-09-19,Rent,6884,Credit Card,Monthly Rent
+2025-09-20,Health,6556,Net Banking,Medicines
+2025-09-21,Entertainment,3542,Net Banking,Concert
+2025-09-23,Travel,2374,Net Banking,Fuel
+2025-09-23,Travel,321,Cash,Cab Fare
+2025-09-23,Rent,6321,Credit Card,PG Rent
+2025-09-24,Subscriptions,1152,Debit Card,Software Subscription
+2025-09-24,Health,1036,Cash,Gym
+2025-09-24,Groceries,3195,Credit Card,Daily Essentials
+2025-09-24,Bills,4219,UPI,Internet Bill
+2025-09-24,Food,261,Credit Card,Lunch
+2025-09-25,Education,13832,UPI,Online Course
+2025-09-27,Health,2526,Cash,Health Checkup
+2025-09-27,Groceries,3745,Cash,Fruits
+2025-09-27,Education,4598,Net Banking,Course Fee
+2025-09-28,Entertainment,3336,Net Banking,Concert
+2025-09-29,Rent,6331,Credit Card,Hostel Fee
+2025-09-29,Food,313,Credit Card,Cafe
+2025-09-30,Health,909,Debit Card,Supplements
+2025-09-30,Entertainment,4080,Debit Card,Party
+2025-10-01,Bills,3785,Net Banking,Water Bill
+2025-10-02,Health,5343,UPI,Medicines
+2025-10-02,Health,3815,Debit Card,Supplements
+2025-10-02,Shopping,9913,Net Banking,Shoes
+2025-10-03,Rent,5302,Debit Card,Hostel Fee
+2025-10-03,Food,256,Credit Card,Restaurant
+2025-10-04,Travel,2801,UPI,Fuel
+2025-10-04,Shopping,4937,Net Banking,Shoes
+2025-10-04,Rent,6574,UPI,PG Rent
+2025-10-04,Entertainment,1082,Debit Card,Party
+2025-10-05,Subscriptions,1760,UPI,Software Subscription
+2025-10-05,Food,229,Debit Card,Dinner
+2025-10-05,Travel,172,Debit Card,Flight
+2025-10-07,Shopping,8833,UPI,Accessories
+2025-10-07,Shopping,2373,Cash,Clothes
+2025-10-09,Food,1000,Credit Card,Lunch
+2025-10-10,Groceries,4568,Net Banking,Milk
+2025-10-10,Shopping,3378,UPI,Online Shopping
+2025-10-10,Shopping,2295,UPI,Accessories
+2025-10-10,Groceries,3323,UPI,Daily Essentials
+2025-10-11,Groceries,3273,Cash,Supermarket
+2025-10-11,Health,4948,Cash,Medicines
+2025-10-11,Groceries,2623,Cash,Daily Essentials
+2025-10-12,Groceries,2256,Credit Card,Vegetables
+2025-10-13,Entertainment,3047,Net Banking,Gaming
+2025-10-14,Subscriptions,706,Cash,Cloud Storage
+2025-10-14,Shopping,4394,UPI,Shoes
+2025-10-15,Subscriptions,1459,Debit Card,Spotify
+2025-10-16,Groceries,1918,Cash,Fruits
+2025-10-17,Subscriptions,1923,Credit Card,Cloud Storage
+2025-10-17,Health,5974,UPI,Gym
+2025-10-18,Food,421,Cash,Dinner
+2025-10-19,Travel,1843,Net Banking,Train Ticket
+2025-10-20,Shopping,418,Cash,Shoes
+2025-10-20,Bills,4567,Debit Card,Electricity Bill
+2025-10-21,Entertainment,1284,Credit Card,Netflix
+2025-10-22,Health,3414,Cash,Doctor Visit
+2025-10-24,Entertainment,4337,Net Banking,Gaming
+2025-10-24,Health,2718,Debit Card,Health Checkup
+2025-10-25,Bills,3094,Debit Card,Gas Bill
+2025-10-25,Rent,13527,UPI,Hostel Fee
+2025-10-27,Groceries,1293,UPI,Milk
+2025-10-27,Subscriptions,331,Net Banking,YouTube Premium
+2025-10-28,Subscriptions,1828,Net Banking,YouTube Premium
+2025-10-30,Entertainment,1416,UPI,Gaming
+2025-10-31,Travel,2076,UPI,Train Ticket
+2025-11-01,Subscriptions,1712,Net Banking,Cloud Storage
+2025-11-02,Health,6074,Net Banking,Doctor Visit
+2025-11-02,Travel,2509,UPI,Bus Ticket
+2025-11-03,Bills,6258,Credit Card,Mobile Recharge
+2025-11-03,Education,7164,Net Banking,Online Course
+2025-11-04,Rent,22632,Debit Card,PG Rent
+2025-11-05,Health,731,UPI,Health Checkup
+2025-11-05,Bills,2075,Credit Card,Water Bill
+2025-11-07,Rent,15879,Debit Card,Monthly Rent
+2025-11-08,Subscriptions,816,Credit Card,Spotify
+2025-11-09,Rent,10617,UPI,Monthly Rent
+2025-11-09,Travel,1549,UPI,Bus Ticket
+2025-11-09,Bills,4365,Debit Card,Water Bill
+2025-11-10,Rent,6639,Credit Card,PG Rent
+2025-11-10,Food,850,Credit Card,Cafe
+2025-11-10,Health,2446,Credit Card,Health Checkup
+2025-11-10,Entertainment,4638,UPI,Netflix
+2025-11-10,Entertainment,1645,Cash,Concert
+2025-11-10,Subscriptions,980,Cash,Software Subscription
+2025-11-11,Groceries,2729,Credit Card,Supermarket
+2025-11-12,Groceries,2179,Net Banking,Fruits
+2025-11-12,Shopping,7838,UPI,Accessories
+2025-11-14,Health,233,Debit Card,Health Checkup
+2025-11-14,Bills,4852,Credit Card,Electricity Bill
+2025-11-15,Food,218,Net Banking,Dinner
+2025-11-17,Subscriptions,213,UPI,Cloud Storage
+2025-11-17,Groceries,1202,Credit Card,Milk
+2025-11-21,Shopping,2673,Cash,Electronics
+2025-11-21,Entertainment,2392,Debit Card,Netflix
+2025-11-22,Rent,12725,Cash,PG Rent
+2025-11-23,Bills,4590,Credit Card,Water Bill
+2025-11-24,Travel,1168,Credit Card,Bus Ticket
+2025-11-25,Health,4423,Credit Card,Doctor Visit
+2025-11-25,Entertainment,2576,Cash,Netflix
+2025-11-26,Subscriptions,961,Credit Card,Software Subscription
+2025-11-29,Food,827,UPI,Lunch
+2025-11-29,Bills,5526,UPI,Mobile Recharge
+2025-11-30,Health,5643,Net Banking,Medicines
+2025-11-30,Food,229,Debit Card,Restaurant
+2025-11-30,Rent,22350,Credit Card,Monthly Rent
+2025-11-30,Bills,2961,Net Banking,Water Bill
+2025-12-01,Education,3217,Debit Card,Books
+2025-12-02,Rent,12409,Net Banking,Hostel Fee
+2025-12-03,Education,5354,Debit Card,Stationery
+2025-12-04,Bills,5879,Debit Card,Internet Bill
+2025-12-04,Shopping,9653,Debit Card,Shoes
+2025-12-04,Shopping,8961,UPI,Online Shopping
+2025-12-05,Subscriptions,575,Net Banking,YouTube Premium
+2025-12-05,Shopping,5577,Debit Card,Electronics
+2025-12-06,Subscriptions,151,Net Banking,YouTube Premium
+2025-12-07,Education,11343,UPI,Online Course
+2025-12-07,Education,8774,Net Banking,Course Fee
+2025-12-08,Shopping,7306,UPI,Online Shopping
+2025-12-09,Subscriptions,611,Net Banking,Software Subscription
+2025-12-09,Education,7792,Cash,Online Course
+2025-12-10,Groceries,4103,Cash,Fruits
+2025-12-10,Health,4791,Cash,Supplements
+2025-12-12,Rent,21749,Debit Card,Hostel Fee
+2025-12-13,Travel,882,Cash,Train Ticket
+2025-12-14,Entertainment,4724,Debit Card,Movie
+2025-12-15,Health,3901,UPI,Gym
+2025-12-15,Entertainment,2074,Net Banking,Party
+2025-12-16,Entertainment,2325,Cash,Netflix
+2025-12-17,Rent,19074,Cash,Hostel Fee
+2025-12-18,Groceries,2597,Debit Card,Daily Essentials
+2025-12-19,Travel,2407,UPI,Cab Fare
+2025-12-19,Rent,16036,Debit Card,Monthly Rent
+2025-12-21,Education,11746,Net Banking,Online Course
+2025-12-22,Entertainment,533,UPI,Concert
+2025-12-22,Entertainment,4857,Debit Card,Movie
+2025-12-27,Health,974,Net Banking,Health Checkup
+2025-12-27,Education,3505,UPI,Online Course
+2025-12-28,Groceries,2577,Cash,Vegetables
+2025-12-30,Shopping,8767,Cash,Accessories
+2025-12-30,Education,2717,Credit Card,Course Fee
+2025-12-31,Groceries,4007,UPI,Daily Essentials
+2025-12-31,Bills,7774,Cash,Gas Bill
